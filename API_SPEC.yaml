@@ -1,0 +1,10 @@
+openapi: 3.1.0
+info:
+  title: ACS API
+  version: 1.0.0
+paths:
+  /v1/health:
+    get:
+      responses:
+        '200':
+          description: OK

@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "id": "auth-basics",
+      "type": "memory",
+      "title": "Authentication Basics",
+      "tags": ["auth", "security", "jwt"],
+      "modified": "2025-10-20T12:00:00Z",
+      "snippet": "...Authentication is the process of verifying the identity of a user using JWT tokens...",
+      "score": 0.95
+    },
+    {
+      "id": "api-error-handling",
+      "type": "rule",
+      "title": "API Error Handling Standards",
+      "tags": ["api", "errors", "standards"],
+      "modified": "2025-10-20T12:00:00Z",
+      "snippet": "...All API errors MUST follow this structure...",
+      "score": 0.82
+    }
+  ],
+  "total": 42,
+  "limit": 20,
+  "offset": 0
+}

@@ -1,0 +1,32 @@
+[Unit]
+Description=Arsenal Context Server
+Documentation=https://github.com/example/arsenal-context-server
+After=network.target
+
+[Service]
+Type=simple
+User=arsenal
+Group=arsenal
+WorkingDirectory=/home/arsenal
+ExecStart=/usr/local/bin/acs --bind 127.0.0.1:4971 --dir /home/arsenal/arsenals --db-path /var/lib/acs/acs.db
+Restart=always
+RestartSec=10
+
+# Security hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/acs
+
+# Resource limits
+LimitNOFILE=65535
+MemoryLimit=512M
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=acs
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,7 @@
+{
+  "ok": true,
+  "uptime": 3600,
+  "version": "0.1.0",
+  "database": true,
+  "filesystem": true
+}

@@ -1,0 +1,14 @@
+{
+  "name": "web-app-starter",
+  "description": "Web application starter pack with authentication and API setup",
+  "include": [
+    "auth-basics",
+    "api-error-handling",
+    "create-api-endpoint"
+  ],
+  "vars": {
+    "framework": "Express",
+    "database": "PostgreSQL",
+    "auth": "JWT"
+  }
+}

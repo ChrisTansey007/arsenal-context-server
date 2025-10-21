@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  acs:
+    image: ghcr.io/example/arsenal-acs:latest
+    container_name: arsenal-context-server
+    restart: unless-stopped
+    ports:
+      - '4971:4971'
+    volumes:
+      - ~/arsenals:/arsenals:ro
+      - acs-data:/data
+    environment:
+      - ACS_BIND=0.0.0.0:4971
+      - ACS_ARSENALS_DIR=/arsenals
+      - ACS_DB_PATH=/data/acs.db
+      - ACS_AUTH_MODE=dev
+      - ACS_LOG_LEVEL=info
+      - ACS_INDEX_WATCH=true
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('http').get('http://localhost:4971/v1/health', (r) => { process.exit(r.statusCode === 200 ? 0 : 1); })"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  acs-data:

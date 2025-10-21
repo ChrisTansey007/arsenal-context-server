@@ -1,0 +1,17 @@
+{
+  "body": "# Authentication Basics\n\n## Overview\n\nAuthentication is the process of verifying the identity of a user or system.\n\n---\n\n# API Error Handling Standards\n\nAll API errors MUST follow this structure...\n\n---\n\n# Create REST API Endpoint\n\nCreate a POST endpoint for /api/users using Express.",
+  "meta": {
+    "idsResolved": [
+      "auth-basics",
+      "api-error-handling",
+      "create-api-endpoint"
+    ],
+    "varsApplied": {
+      "framework": "Express",
+      "method": "POST",
+      "endpoint": "/api/users"
+    },
+    "truncated": false,
+    "tokenCount": 3250
+  }
+}
